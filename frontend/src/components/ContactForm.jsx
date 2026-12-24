@@ -121,10 +121,11 @@ export default function ContactForm({ selectedCourse = "", appConfig = null }) {
           className="lg:col-span-5 on-plum bg-primary text-white rounded-2xl p-7 sm:p-10 flex flex-col gap-8"
         >
           <div className="flex flex-col gap-3">
-            <h2 className="h2">Start your beauty career</h2>
+            <h2 className="h2">Start Your Professional Beauty Career in Dehradun</h2>
             <p className="text-white/80 leading-relaxed max-w-md">
-              Tell us which course interests you and an advisor will get back to
-              you.
+              Looking for professional makeup classes or beauty courses in
+              Dehradun? Share your details and our academy counsellor will help
+              you choose the right course based on your career goals.
             </p>
           </div>
 

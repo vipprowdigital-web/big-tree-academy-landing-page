@@ -14,6 +14,7 @@ import Articles from "@/components/Articles";
 import CtaBand from "@/components/CtaBand";
 import AdminProcessTimeline from "@/components/AdminProcessTimeline";
 import ContactForm from "@/components/ContactForm";
+import Faqs from "@/components/Faqs";
 import Footer from "@/components/Footer";
 import BottomNavbar from "@/components/BottomNavbar";
 import { scrollTo } from "@/utils/scroll.utils";
@@ -52,12 +53,13 @@ export default function Home() {
         <Courses onContactClick={scrollToContact} />
       </div>
       <LearnSteps />
-      <Services appName={appConfig?.appName} />
+      <Services />
       <StudentWorkGallery />
       <Testimonials />
       <CtaBand onContactClick={() => scrollToContact()} />
       <Articles />
       <AdminProcessTimeline />
+      <Faqs />
       <Footer appConfig={appConfig} />
       <BottomNavbar
         onContactClick={() => scrollToContact()}

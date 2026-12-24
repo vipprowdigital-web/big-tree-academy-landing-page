@@ -108,11 +108,11 @@ export default function ArticleView({ id }) {
                 {Array.isArray(article.gallery_images) &&
                   article.gallery_images.length > 0 && (
                     <div className="grid grid-cols-2 gap-3">
-                      {article.gallery_images.map((src) => (
+                      {article.gallery_images.map((src, i) => (
                         <div key={src} className="crop relative aspect-4/3">
                           <Image
                             src={src}
-                            alt=""
+                            alt={`${article.title} - photo ${i + 1}`}
                             fill
                             sizes="(min-width: 768px) 24rem, 50vw"
                             className="object-cover"

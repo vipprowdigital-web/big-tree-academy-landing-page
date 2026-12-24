@@ -87,7 +87,7 @@ export default function HeroSection({ appName }) {
         <Image
           data-hero-bg
           src={HERO_IMAGE}
-          alt=""
+          alt="Makeup artist at work at The Big Tree Beauty Academy in Dehradun"
           fill
           priority
           // The photo is cropped to fill a tall, narrow hero on phones, so the browser
@@ -102,15 +102,16 @@ export default function HeroSection({ appName }) {
       <div className="frame grid grid-cols-1 items-center gap-10 py-14 sm:py-20 min-h-[calc(100svh-4rem)] sm:min-h-[calc(100svh-4.5rem)] lg:py-24">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-7 text-center [text-shadow:0_1px_14px_rgb(27_7_23/0.5)]">
           <h1 data-hero-in className="h1">
-            Train for a career in beauty, hands on.
+            Professional Beauty &amp; Makeup Academy in Dehradun
           </h1>
           <p
             data-hero-in
             className="max-w-xl text-[1.0625rem] leading-relaxed text-white/85"
           >
-            {appName ? `${appName} teaches` : "Learn"} makeup, hair, nails and
-            skin care in a working academy, with expert mentors and a
-            certificate at the end.
+            Build your career in the beauty industry with The Big Tree Beauty
+            Academy in Dehradun, Uttarakhand. Explore professional makeup,
+            hairstyling, nail art, skincare and cosmetology courses with
+            hands-on training, expert mentors and certification.
           </p>
 
           <div

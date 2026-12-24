@@ -72,9 +72,12 @@ export default function LearnSteps() {
     <section ref={root} className="section bg-surface">
       <div className="frame flex flex-col gap-10">
         <div data-reveal className="flex flex-col gap-3 max-w-2xl">
-          <h2 className="h2">Learn the craft at our academy</h2>
+          <h2 className="h2">Hands-On Makeup &amp; Beauty Training</h2>
           <p className="lead">
-            Watch, practice and see the academy for yourself.
+            Experience professional beauty education through live
+            demonstrations, practical makeup classes, real-model practice and
+            personalised guidance. Develop technical skills using professional
+            beauty products, tools and modern industry techniques.
           </p>
         </div>
 

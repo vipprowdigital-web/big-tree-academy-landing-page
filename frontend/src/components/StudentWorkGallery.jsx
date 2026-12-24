@@ -186,9 +186,11 @@ export default function GallerySection() {
     <section ref={root} id="gallery" className="section bg-surface">
       <div className="frame flex flex-col gap-10">
         <div data-reveal className="flex flex-col gap-3 max-w-2xl">
-          <h2 className="h2">Gallery</h2>
+          <h2 className="h2">Explore Our Beauty Academy &amp; Student Work</h2>
           <p className="lead">
-            A glimpse of life at our academy: classes, practice sessions and student looks.
+            Discover student creativity, professional makeup looks, hairstyling,
+            nail artistry, classroom demonstrations and practical training
+            sessions at our beauty academy in Dehradun.
           </p>
         </div>
 

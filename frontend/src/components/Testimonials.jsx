@@ -63,9 +63,15 @@ export default function Testimonials() {
       className="section bg-primary text-white on-plum overflow-hidden"
     >
       <div className="frame flex flex-col gap-10">
-        <h2 data-reveal className="h2 max-w-2xl">
-          What our students say
-        </h2>
+        <div data-reveal className="flex flex-col gap-3 max-w-2xl">
+          <h2 className="h2">
+            Student Reviews &amp; Experiences at The Big Tree Beauty Academy
+          </h2>
+          <p className="text-white/80 leading-relaxed">
+            Discover the learning experiences of students pursuing professional
+            makeup, hair, nail and beauty courses at our academy in Dehradun.
+          </p>
+        </div>
 
         {loading ? (
           <p className="text-white/80">Loading student stories…</p>

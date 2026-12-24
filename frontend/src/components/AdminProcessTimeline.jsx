@@ -80,7 +80,11 @@ export default function AdmissionTimeline() {
       <div className="frame flex flex-col gap-12">
         <div data-reveal className="flex flex-col gap-3 max-w-2xl">
           <h2 className="h2">Join in five simple steps</h2>
-          <p className="lead">From first conversation to first class.</p>
+          <p className="lead">
+            Start your professional beauty education in Dehradun through a
+            simple admission process, from career consultation and course
+            selection to enrolment and practical training.
+          </p>
         </div>
 
         <ol data-steps className="relative grid gap-8 lg:grid-cols-5 lg:gap-6">

@@ -18,10 +18,12 @@ export default function CtaBand({ onContactClick }) {
           className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 rounded-3xl bg-secondary p-6 sm:p-10 lg:p-12"
         >
           <div className="md:col-span-7 flex flex-col gap-5">
-            <h2 className="h2">Ready to start your beauty career?</h2>
+            <h2 className="h2">Begin Your Makeup &amp; Beauty Career</h2>
             <p className="text-primary/80 leading-relaxed max-w-lg">
-              Tell us what you want to learn and an advisor will help you pick
-              the right course and batch.
+              Explore professional makeup artist courses, cosmetology
+              programmes and beauty training at The Big Tree Beauty Academy.
+              Connect with our admission counsellor to learn about course
+              details, fees and upcoming batches.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <button

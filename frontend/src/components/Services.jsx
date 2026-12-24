@@ -7,7 +7,7 @@ import { services } from "@/seeds/services";
 import { scrollTo } from "@/utils/scroll.utils";
 import { useReveal } from "@/utils/motion";
 
-export default function Services({ appName }) {
+export default function Services() {
   const root = useRef(null);
   useReveal(root);
 
@@ -39,12 +39,13 @@ export default function Services({ appName }) {
 
         <div className="lg:col-span-7 flex flex-col gap-7">
           <div data-reveal className="flex flex-col gap-3">
-            <h2 className="h2">
-              Why students choose {appName || "our academy"}
-            </h2>
+            <h2 className="h2">Why Choose The Big Tree Beauty Academy?</h2>
             <p className="lead">
-              Training that is practical from the first week and aimed at a real
-              career.
+              Choosing the best beauty academy in Dehradun requires considering
+              practical training, trainer experience, course curriculum and
+              career support. The Big Tree Beauty Academy focuses on
+              professional education, hands-on learning and developing
+              industry-ready beauty skills.
             </p>
           </div>
 

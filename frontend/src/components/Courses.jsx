@@ -97,7 +97,8 @@ export default function Courses({ onContactClick }) {
           <div data-reveal className="flex flex-col gap-3 max-w-2xl">
             <h2 className="h2">Courses built for working artists</h2>
             <p className="lead">
-              Pick a course, see the duration and fee, and reserve your seat.
+              Explore career-focused beauty courses. Choose the right programme
+              to develop practical skills and professional confidence.
             </p>
           </div>
 

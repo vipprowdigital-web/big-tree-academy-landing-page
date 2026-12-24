@@ -11,6 +11,7 @@ const LINKS = [
   { label: "Gallery", id: "gallery" },
   { label: "Articles", id: "articles" },
   { label: "Admission", id: "admission" },
+  { label: "FAQs", id: "faqs" },
 ];
 
 export default function Navbar({ appName }) {

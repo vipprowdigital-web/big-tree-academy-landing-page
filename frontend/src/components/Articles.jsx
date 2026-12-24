@@ -34,7 +34,7 @@ export function ArticleCard({ article }) {
         {article.thumbnail ? (
           <Image
             src={article.thumbnail}
-            alt=""
+            alt={article.title}
             fill
             sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
             className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
@@ -42,7 +42,7 @@ export function ArticleCard({ article }) {
         ) : (
           <Image
             src="/assets/images/logos/big-tree-logo2.png"
-            alt=""
+            alt="The Big Tree Beauty Academy logo"
             fill
             sizes="30vw"
             className="object-contain p-10"
@@ -203,7 +203,11 @@ export default function Articles() {
         >
           <div className="flex flex-col gap-3 max-w-2xl">
             <h2 className="h2">Tips and stories from the academy</h2>
-            <p className="lead">Short reads from our mentors and students.</p>
+            <p className="lead">
+              Explore expert makeup tips, beauty industry trends, professional
+              course guides and career opportunities for aspiring beauty
+              professionals in Dehradun.
+            </p>
           </div>
           <Link
             href="/articles"

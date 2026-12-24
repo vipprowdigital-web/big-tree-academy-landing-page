@@ -1,5 +1,4 @@
 import localFont from "next/font/local";
-import Script from "next/script";
 import "./globals.css";
 
 const GTM_ID = "GTM-THWGH5GB";
@@ -14,9 +13,11 @@ const manrope = localFont({
 });
 
 export const metadata = {
-  title: "The Big Tree Beauty Academy",
+  title: "Makeup Academy in Dehradun | The Big Tree Beauty Academy",
   description:
-    "Professional makeup, hair, beauty and nail training with live demonstrations, model work and expert mentors.",
+    "Build a beauty career with practical makeup, hair, nail and skincare courses at The Big Tree Beauty Academy in Dehradun, Uttarakhand. Enquire about admissions.",
+  keywords:
+    "beauty academy in Dehradun, makeup academy in Dehradun, beauty courses in Dehradun, cosmetology course in Dehradun, hair course in Dehradun, nail art course in Dehradun, skincare course in Dehradun, beauty school in Dehradun, beauty institute in Uttarakhand",
   icons: {
     icon: "/assets/images/logos/the-big-tree-mark.png",
     apple: "/assets/images/logos/the-big-tree-mark.png",
@@ -28,15 +29,11 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${manrope.variable} h-full antialiased`}>
       <head>
         {/* Google Tag Manager */}
-        <Script id="gtm-script" strategy="afterInteractive">
-          {`
-            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer','${GTM_ID}');
-          `}
-        </Script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`,
+          }}
+        />
       </head>
       <body className="min-h-full flex flex-col">
         {/* Google Tag Manager (noscript) */}
