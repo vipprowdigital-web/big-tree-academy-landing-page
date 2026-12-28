@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/card";
 import { Loader2, FileText, UploadIcon, XIcon } from "lucide-react";
 import { toast } from "sonner";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router";
 import { useFileUpload } from "@/hooks/use-file-upload";
 
 import {

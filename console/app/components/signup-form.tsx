@@ -10,7 +10,7 @@ import {
 } from "~/components/ui/field";
 import { Input } from "~/components/ui/input";
 import React, { useState } from "react";
-import { Link, useNavigate } from "react-router-dom"; // for redirect
+import { Link, useNavigate } from "react-router"; // for redirect
 import { useAuth } from "~/hooks/useAuth";
 
 export function SignupForm({
