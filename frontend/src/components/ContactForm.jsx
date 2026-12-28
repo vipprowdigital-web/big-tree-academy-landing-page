@@ -114,7 +114,12 @@ export default function ContactForm({ selectedCourse = "", appConfig = null }) {
   ].filter(Boolean);
 
   return (
-    <section ref={root} className="section bg-white" id="contact">
+    <section
+      ref={root}
+      className="section bg-white"
+      id="contact"
+      aria-label="Makeup classes and beauty courses in Dehradun enquiry"
+    >
       <div className="frame grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
         <div
           data-reveal

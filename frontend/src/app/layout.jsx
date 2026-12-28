@@ -17,7 +17,7 @@ export const metadata = {
   description:
     "Build a beauty career with practical makeup, hair, nail and skincare courses at The Big Tree Beauty Academy in Dehradun, Uttarakhand. Enquire about admissions.",
   keywords:
-    "beauty academy in Dehradun, makeup academy in Dehradun, beauty courses in Dehradun, cosmetology course in Dehradun, hair course in Dehradun, nail art course in Dehradun, skincare course in Dehradun, beauty school in Dehradun, beauty institute in Uttarakhand",
+    "beauty academy in Dehradun, makeup academy in Dehradun, Makeup Classes in Dehradun, beauty courses in Dehradun, cosmetology courses in Dehradun, hair course in Dehradun, nail art course in Dehradun, skincare course in Dehradun, beauty school in Dehradun, beauty institute in Uttarakhand, professional makeup courses, makeup courses in Dehradun, cosmetology courses in Dehradun, beauty therapy courses, professional beauty training, practical makeup classes, makeup training in Dehradun, best beauty academy in Dehradun, cosmetology training, professional beauty education, beauty academy, student makeup work, professional makeup training",
   icons: {
     icon: "/assets/images/logos/the-big-tree-mark.png",
     apple: "/assets/images/logos/the-big-tree-mark.png",

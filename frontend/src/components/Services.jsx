@@ -12,7 +12,12 @@ export default function Services() {
   useReveal(root);
 
   return (
-    <section ref={root} id="about" className="section bg-white">
+    <section
+      ref={root}
+      id="about"
+      aria-label="Best beauty academy in Dehradun: cosmetology training and professional beauty education"
+      className="section bg-white"
+    >
       <div className="frame grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         <div data-reveal className="lg:col-span-5">
           <div className="relative max-w-md mx-auto lg:max-w-none pb-10 pr-10 sm:pr-14">

@@ -87,7 +87,7 @@ export default function HeroSection({ appName }) {
         <Image
           data-hero-bg
           src={HERO_IMAGE}
-          alt="Makeup artist at work at The Big Tree Beauty Academy in Dehradun"
+          alt="Professional makeup courses at the best beauty academy in Dehradun"
           fill
           priority
           // The photo is cropped to fill a tall, narrow hero on phones, so the browser

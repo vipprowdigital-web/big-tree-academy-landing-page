@@ -69,7 +69,11 @@ export default function LearnSteps() {
   );
 
   return (
-    <section ref={root} className="section bg-surface">
+    <section
+      ref={root}
+      aria-label="Professional beauty training, practical makeup classes and makeup training in Dehradun"
+      className="section bg-surface"
+    >
       <div className="frame flex flex-col gap-10">
         <div data-reveal className="flex flex-col gap-3 max-w-2xl">
           <h2 className="h2">Hands-On Makeup &amp; Beauty Training</h2>

@@ -29,6 +29,11 @@ RUN npm ci --omit=dev
 FROM node:20-alpine AS build-env
 
 WORKDIR /app
+# VITE_* values are inlined at build time, so pass them as build args.
+ARG VITE_API_URL
+ARG VITE_APP_NAME
+ENV VITE_API_URL=$VITE_API_URL
+ENV VITE_APP_NAME=$VITE_APP_NAME
 COPY . .
 COPY --from=development-dependencies-env /app/node_modules ./node_modules
 RUN npm run build

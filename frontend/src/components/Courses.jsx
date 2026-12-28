@@ -91,7 +91,12 @@ export default function Courses({ onContactClick }) {
   ];
 
   return (
-    <section ref={root} id="courses" className="section bg-white">
+    <section
+      ref={root}
+      id="courses"
+      aria-label="Makeup courses, cosmetology courses and beauty therapy courses in Dehradun"
+      className="section bg-white"
+    >
       <div className="frame flex flex-col gap-10">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div data-reveal className="flex flex-col gap-3 max-w-2xl">

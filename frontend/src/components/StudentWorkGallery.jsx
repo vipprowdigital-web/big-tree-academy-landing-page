@@ -183,7 +183,12 @@ export default function GallerySection() {
   if (!loading && photos.length === 0 && !error) return <div ref={root} hidden />;
 
   return (
-    <section ref={root} id="gallery" className="section bg-surface">
+    <section
+      ref={root}
+      id="gallery"
+      aria-label="Beauty academy gallery: student makeup work and professional makeup training"
+      className="section bg-surface"
+    >
       <div className="frame flex flex-col gap-10">
         <div data-reveal className="flex flex-col gap-3 max-w-2xl">
           <h2 className="h2">Explore Our Beauty Academy &amp; Student Work</h2>
